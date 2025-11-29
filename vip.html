@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Exclusieve Plan Form</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      input,
+      select {
+        background-color: #374151 !important; /* bg-gray-700 */
+        color: #ffffff !important;
+      }
+
+      input:-webkit-autofill,
+      input:-webkit-autofill:hover,
+      input:-webkit-autofill:focus,
+      select:-webkit-autofill {
+        -webkit-box-shadow: 0 0 0px 1000px #374151 inset !important;
+        -webkit-text-fill-color: white !important;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-900 text-white min-h-screen flex items-center justify-center px-4">
+    <div class="w-full max-w-2xl bg-gray-800 p-8 rounded-lg shadow-lg">
+      <h2 class="text-3xl font-bold mb-6 text-center text-indigo-400">Start your Journey - Choose a Plan</h2>
+      <form action="process.php" method="post" class="space-y-6">
+        <!-- First Name -->
+        <div>
+          <label class="block text-sm font-medium mb-1">First Name</label>
+          <div class="flex items-center bg-gray-700 rounded-md p-2">
+            <i class="fa fa-user text-white mr-2"></i>
+            <input
+              name="first_name"
+              type="text"
+              placeholder="First Name"
+              class="bg-gray-700 border-none w-full text-white placeholder-gray-400 focus:outline-none focus:ring-0"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- Last Name -->
+        <div>
+          <label class="block text-sm font-medium mb-1">Last Name</label>
+          <div class="flex items-center bg-gray-700 rounded-md p-2">
+            <i class="fa fa-user text-white mr-2"></i>
+            <input
+              name="last_name"
+              type="text"
+              placeholder="Last Name"
+              class="bg-gray-700 border-none w-full text-white placeholder-gray-400 focus:outline-none focus:ring-0"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div>
+          <label class="block text-sm font-medium mb-1">E-Mail</label>
+          <div class="flex items-center bg-gray-700 rounded-md p-2">
+            <i class="fa fa-envelope text-white mr-2"></i>
+            <input
+              name="email"
+              type="email"
+              placeholder="E-Mail Address"
+              class="bg-gray-700 border-none w-full text-white placeholder-gray-400 focus:outline-none focus:ring-0"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- Phone -->
+        <div>
+          <label class="block text-sm font-medium mb-1">Phone #</label>
+          <div class="flex items-center bg-gray-700 rounded-md p-2">
+            <i class="fa fa-phone text-white mr-2"></i>
+            <input
+              name="phone"
+              type="text"
+              placeholder="(845)555-1212"
+              class="bg-gray-700 border-none w-full text-white placeholder-gray-400 focus:outline-none focus:ring-0"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- Plan Select -->
+        <div>
+          <label class="block text-sm font-medium mb-1">Plans</label>
+          <div class="flex items-center bg-gray-700 rounded-md p-2">
+            <i class="fa fa-list text-white mr-2"></i>
+            <select
+              name="state"
+              class="bg-gray-700 border-none w-full text-white focus:outline-none focus:ring-0"
+              required
+            >
+              <option value="VIP" class="text-black">VIP</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Purpose -->
+        <div>
+          <label class="block text-sm font-medium mb-2">Purpose:</label>
+          <div class="flex flex-col gap-2 pl-4">
+            <label class="inline-flex items-center">
+              <input type="radio" name="hosting"  class="text-indigo-500 focus:ring-0" />
+              <span class="ml-2">Personal</span>
+            </label>
+            <label class="inline-flex items-center">
+              <input type="radio" name="hosting"  class="text-indigo-500 focus:ring-0" />
+              <span class="ml-2">Company</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex flex-wrap justify-between gap-3">
+          <button
+            type="submit"
+            class="bg-indigo-500 hover:bg-indigo-600 text-white px-6 py-2 rounded-md font-semibold">
+            Send <i class="fa fa-paper-plane ml-1"></i>
+          </button>
+          <a href="logout.php" class="bg-red-500 hover:bg-red-600 text-white px-6 py-2 rounded-md font-semibold">Logout</a>
+          <a href="index.html" class="bg-gray-600 hover:bg-gray-700 text-white px-6 py-2 rounded-md font-semibold">Home</a>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
